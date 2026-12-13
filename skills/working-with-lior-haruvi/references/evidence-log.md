@@ -109,3 +109,4 @@ Quotes are verbatim, typed by me (human-classified turns only). Card numbers ref
 - 22/26 strengthened: "move PR to ready for review" on 5802, 6101, 6716, 6926, 6958, 7301, 7447; "what is the status here?" on 5371, 7260, 7334; "why is this stuck?" 7475
 - 13 strengthened: 6696 "all buttons and all headings use Title Case (every word capitalized), everywhere"
 - Open question (rule 15): 7399 "We need to make sure all Filters on all screens uses the storybook \"filtersidebar\" component"; 7475 "I want all screens to be fixed. If that's a storybook component change, why isn't it applied on all screens?"
+- Answered 2026-12-13 (PR #23): rule 15 exception confirmed ("yes apply it to every screen that already uses it"); rule 36 confirmed ("yes name the element"; source 6101 "put \"Configure Columns pop-up (...)\" at the start of the progress headline").

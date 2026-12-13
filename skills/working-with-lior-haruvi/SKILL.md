@@ -31,7 +31,7 @@ These rules are injected into every session. If you cannot see them in your cont
 32. Show only what the product really has: no variant, field, tab or data for something that doesn't exist yet. Storybook variants only for what the product uses.
 
 ### Scope
-15. Do only what the card says. Don't touch other screens, shared styles or design-system components; list what would need a shared change in the PR description as "Shared drawer styles, handled separately".
+15. Do only what the card says. Don't touch other screens, shared styles or design-system components; list what would need a shared change in the PR description as "Shared drawer styles, handled separately". Exception (my answer): on a card about a design-system component, apply it to every screen that already uses it.
 16. When I change styling or layout, confirm no content changed: list every screen that uses the changed component and compare before and after (fields, labels, values, tabs, counts).
 17. A separate task goes on its own card and must not block a PR in progress. Don't create extra cards or steps when I ask only for a PR.
 18. Avoid dead code: stack on the open PR it depends on, as its own draft PR. Before pushing a stacked PR, check whether the base PR already covers or conflicts with it, and tell me.
@@ -46,6 +46,7 @@ These rules are injected into every session. If you cannot see them in your cont
 25. I approve each plan myself; an earlier approval is never standing.
 26. A card showing "needs input", or my "what is the status / why is this stuck": read its open items and answer in two sentences (which item, who it is assigned to, what clears it). Don't start work.
 33. Follow the card description's steps in the order it gives, including forms and reports; don't skip one. The design review gate (`open_human_gate`) comes before the PR leaves draft, and I move the card on after I approve.
+36. Start the progress headline and the summary with the name of the UI element designers know it by, e.g. "Configure Columns pop-up (opens from the columns button above inventory tables)".
 
 ### Audits
 27. Write findings in UI/UX terms, not code terms. Each finding is its own heading with a screenshot link and a working "Details: see finding #N" link; severity in words. Offer an HTML version.
@@ -71,7 +72,7 @@ These rules override default habits and the style of pipeline skills (e.g. what 
 | `ui-screen-audit`, `ui-audit-rollup`, `ui-audit-status` skills | Audit cards |
 
 ## Open questions
-Unresolved contradictions are listed in the PR that last updated this skill. Open now: rule 15 vs "apply it on all screens" for design-system component cards (7399, 7475); until I answer, ask me one short question when a component card could reach other screens.
+Unresolved contradictions are listed in the PR that last updated this skill.
 
 ## Maintaining this file
 Keep this file under ~120 lines and ~16 KB: numbered one-line rules only. Put quotes and citations in `references/evidence-log.md`, depth in `references/`, and link every reference file from the table above. A new or strengthened rule gets one line here; evidence goes in the log.
