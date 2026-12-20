@@ -65,8 +65,8 @@ The catalog of known issue kinds, from the first 7 screen audits and Lior's revi
 | T22 | Trash icon removes a filter | By design |
 | U03 | Side panel covers the table | By design |
 | U06 | No table error state | Global error pop-up already handles failed requests |
-| T29 | Disabled sanction dropdown in the side-panel header | Won't fix | Card 6128: by design |
-| T30 | Table search applies on Enter | Won't fix | Card 6128: by design |
+| T29 | Disabled sanction dropdown in the side-panel header | Won't fix: by design (card 6128) |
+| T30 | Table search applies on Enter | Won't fix: by design (card 6128) |
 | T17 | Empty value shows nothing | By design: empty values stay empty, or show a "no info" tag in some places |
 
 ## Retired
