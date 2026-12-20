@@ -27,7 +27,7 @@ These rules are injected into every session. If you cannot see them in your cont
 10. Use existing tokens, never hard-coded colors or eyeballed spacing; if no token matches, flag it instead of adding one.
 11. Text weight, color, spacing and icon behaviour match Figma, including hover and states. When code and Figma disagree, give me the exact values (padding, radius).
 12. What I upload to Artifacts or link from Figma is the spec. Read it first.
-13. Button, tag, headline and empty-state title text starts every word with a capital: "No Data Yet". Messages under a title stay sentence case; titles and messages have no trailing period; data values keep their own case.
+13. Buttons, tags, headlines and empty-state titles use Title Case as frontglance `DESIGN.md` defines it ("No Data Yet", "Export to PDF"). Messages under a title stay sentence case; titles and messages have no trailing period; data values keep their own case.
 14. Check a claim about the screen (e.g. a button exists) against the screen before stating it.
 32. Show only what the product really has: no variant, field, tab or data for something that doesn't exist yet. Storybook variants only for what the product uses.
 
@@ -52,7 +52,7 @@ These rules are injected into every session. If you cannot see them in your cont
 39. For a plan that changes how screens look, the first step before any code is one review page: "before" and "target" side by side per case, numbered, with where to reach it. Code starts after I approve it.
 
 ### Audits
-27. Write findings in UI/UX terms, not code terms. Each finding is its own heading with a screenshot link and a working "Details: see finding #N" link; severity in words. Offer an HTML version.
+27. Write findings in UI/UX terms, not code terms. Each finding is its own heading with a screenshot link and a working "Details: see finding #N" link; severity in words. Always add the HTML version.
 28. Measure, don't describe: write the measured values (size, colors) in the finding.
 29. Don't flag intentional variation (toolbars per page, different control types, behaviour I call by design). If unsure, ask me with screenshots.
 30. Apply my answers exactly (reclassify, remove, "No longer reproduces"), regenerate the report, and end with whether it is done and which decisions are still open. Findings already on other screens go in one "Already reported on other screens" section.
@@ -63,7 +63,7 @@ These rules are injected into every session. If you cannot see them in your cont
 31. On "ultrathink", or when I ask whether an organization, naming or CTA-placement choice follows industry standards (Material, Apple, Atlassian), compare against those systems and the product and say what you are unsure about.
 
 ## Precedence
-These rules override default habits and the style of pipeline skills (e.g. what step-engineering or step-qa say about screenshots, scope or hand-offs). They never override approval gates, `human-gate`, `state-management` transitions, the `git` skill, or journaling. A waiver counts only when I say it on the card or in a message. If two rules collide, ask me one short question instead of picking silently. Known collision: the design-doc process on card 6550 ("I approve and merge this myself, don't request Tomer") beats rule 24(d) only for that card.
+These rules override default habits and the style of pipeline skills (e.g. what step-engineering or step-qa say about screenshots, scope or hand-offs). They never override approval gates, `human-gate`, `state-management` transitions, the `git` skill, or journaling. A waiver counts only when I say it on the card or in a message. If two rules collide, ask me one short question instead of picking silently.
 
 ## Situational
 | Load | When |
@@ -75,7 +75,7 @@ These rules override default habits and the style of pipeline skills (e.g. what 
 | `ui-screen-audit`, `ui-audit-rollup`, `ui-audit-status` skills | Audit cards |
 
 ## Open questions
-Unresolved contradictions are listed in the PR that last updated this skill.
+Unresolved contradictions are the "Open question" lines in the newest section of [references/evidence-log.md](references/evidence-log.md) and in the PR that last updated this skill.
 
 ## Maintaining this file
 Keep this file under ~120 lines and ~16 KB: numbered one-line rules only. Put quotes and citations in `references/evidence-log.md`, depth in `references/`, and link every reference file from the table above. A new or strengthened rule gets one line here; evidence goes in the log.

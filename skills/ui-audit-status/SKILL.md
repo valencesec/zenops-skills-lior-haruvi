@@ -1,6 +1,6 @@
 ---
 name: ui-audit-status
-description: Build the UI audit progress dashboard (screens audited, issues found per screen, issues fixed, screens left to audit) as an HTML report on this card. Use when a card asks for the UI audit status or progress dashboard.
+description: Use when a card asks for the UI audit status or progress dashboard - screens audited and left, issues found and fixed, Storybook coverage.
 ---
 
 # UI audit status dashboard
