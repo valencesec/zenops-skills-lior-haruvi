@@ -1,6 +1,6 @@
 ---
 name: ui-audit-rollup
-description: Combine several UI screen audit cards into one master component inventory and one cross-screen list of issue kinds, classified with Lior's triage rules, and plan or create the fix, UX/UI and decision cards for them. Use when a card asks for a roll-up of UI screen audits.
+description: Use when a card asks for a roll-up of UI screen audits, or to plan or create the fix, UX/UI and decision cards from several audit cards' findings.
 ---
 
 # UI Audit Roll-up
@@ -33,7 +33,7 @@ Write for a product designer, following the "Writing for a product designer" sec
 4. **Classify:** use the kind's category. Read each kind's name from `issue-kinds.md` and never show a catalog kind blank or as "proposed new kind". A finding with no catalog kind stays "Proposed new kind": group similar ones and suggest one kind for them. Map a proposed kind that matches a rule in `DESIGN.md` to that rule's kind, and merge duplicates.
    Every kind gets a **plain name** and a one-line **What it means**, with an example (for example: "Dash instead of 'No information' — an empty value shows '-' on one screen and 'N/A' on another."). Show them in the report, next to each card in the routing plan, and on the card drafts.
    **Trivial decisions must be real yes/no questions.** Before you propose the decisions card, check each one. If it needs design work (options to explore, a layout, several screens), move it to UX/UI process as a design task and say so.
-5. **Existing cards:** update these instead of creating new ones. The result count next to the search box goes to card 6316. Tooltip look-alikes and tooltip content consistency go to card 6335. Tooltip-related findings that are missing tooltips (T06) or cut-off text (T10) still get normal fix cards.
+5. **Existing cards:** update these instead of creating new ones while they are open. Card 6316 (result count next to the search box) is done, so new result-count findings (T38) follow `routing.md` like any other Bug. Tooltip look-alikes and tooltip content consistency go to card 6335. Tooltip-related findings that are missing tooltips (T06) or cut-off text (T10) still get normal fix cards.
 6. **Deferred and dashboard findings:** findings under "Deferred by Lior" and "Dashboard design task (for Lior)" in a report get no fix cards. List them in `ui-audit-rollup.md` under "Deferred" and "For the dashboard design task".
 7. **Open questions:** questions Lior left open in a report ("Open, Lior hasn't decided yet") go to the decisions card.
 8. **Route** (only in `propose` or `create` mode): follow `routing.md` for every issue except U11 in the merged list. One card per issue, with every affected screen listed, never one card per screen. Before creating anything, check for open cards from earlier roll-ups on the same issue and update them instead.

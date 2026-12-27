@@ -1,6 +1,6 @@
 ---
 name: ui-screen-audit
-description: Audit one screen of the Valence platform for UI consistency and classify every finding with Lior's triage rules. Produces a report only; turning findings into cards happens in the ui-audit-rollup skill. Use when a card asks for a UI screen audit.
+description: Use when a card asks for a UI screen audit of one Valence platform screen; writes a classified report only, never cards or fixes (those belong to ui-audit-rollup).
 ---
 
 # UI Screen Audit
@@ -74,7 +74,7 @@ Update the progress headline with the summary line, then complete the session as
 
 ## When Lior makes a new rule
 
-If Lior, in this card, decides a general rule (not a one-off answer), open a draft pull request to frontglance adding it to `DESIGN.md` in the right section, assigned to Lior. She approves and merges it. If she approves a new issue kind, open a draft pull request to `valencesec/zenops-skills-lior-haruvi` adding it to `references/issue-kinds.md`. Link both pull requests in the report. Never merge either.
+If Lior, in this card, decides a general rule (not a one-off answer), open a draft pull request to frontglance adding it to `DESIGN.md` in the right section, assigned to Lior. She approves and merges it. If she approves a new issue kind, open a draft pull request to `valencesec/zenops-skills-lior-haruvi` adding it to `skills/ui-screen-audit/references/issue-kinds.md`. Link both pull requests in the report. Never merge either.
 
 ## Quality bar
 

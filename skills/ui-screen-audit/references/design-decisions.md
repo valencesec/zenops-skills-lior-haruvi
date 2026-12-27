@@ -31,6 +31,5 @@ Lior Haruvi owns `DESIGN.md`. Treat its rules as facts: anything that breaks one
 
 Kept here until Lior decides whether they belong in `DESIGN.md`:
 
-- Where the outlined icon-only button rule was found: Security Checks Dashboard (card 6123, finding #5) and Integrations Inventory (card 6111, finding #3, the Accounts-tab download button).
 - Side-panel examples: section rows "Admin Accounts 1" and "Threats 3"; the section link "View in Activity Monitoring"; the attribute row "Reports To manager@mail.com"; "No information" shown in gray.
 - "Don't question the size" for the 10px text style.

@@ -108,7 +108,7 @@ If no existing pattern fits, recommend how the Design System should evolve.
 
 Include screenshots whenever possible. Capture Design System components from Storybook and product usage from a running
 environment (a dev stage via **dev-stage**, driven with **agent-browser-core**). Put examples you compare side by side
-at the same viewport size. Save them under the rules in **artifacts**. When no environment is available, say so and
+at the same viewport size. Save them under the rules in **zenops-artifacts**. When no environment is available, say so and
 cite file paths and line numbers instead.
 
 ## Expected output
