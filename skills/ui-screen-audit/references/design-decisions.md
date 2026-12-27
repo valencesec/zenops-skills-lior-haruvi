@@ -7,25 +7,13 @@ Lior Haruvi owns `DESIGN.md`. Treat its rules as facts: anything that breaks one
 ## How to judge findings
 
 - **Bug vs decision:** a finding that breaks a rule in `DESIGN.md` is a Bug. A finding no rule covers is a decision for Lior (Trivial decision or UX/UI process, see `triage-rules.md`); don't call it a Bug.
-- **Shared UI behaves the same on every screen.** If a shared element works on some screens and breaks on others, flag it once and list the screens.
-- **Widgets:** do flag a summary widget that doesn't show which row the active filter came from. Locked rows while a filter is on are by design.
-- **Side panels:** besides the rules in `DESIGN.md`, each of these is a Bug: a gray section heading, a black or bold attribute label, a gray value, or a colon after a label.
-- **Smaller than 10px** text is a Bug.
-- **Panel width:** an item detail panel with a width other than 800px is a Bug. Filter pickers like the Add-filter drawer are exempt.
-- **Cut-off text:** missing "…", not fitting at wider screen sizes, or hiding data people need to read (table values, names, IPs) without the full value on hover is a Bug. A cut-off search hint is never flagged.
+- **Shared UI:** when a shared element breaks `DESIGN.md`'s same-on-every-screen rule, flag it once and list the screens.
 
 ## Never flag
 
-- Target size (click areas under 24px)
-- Keyboard access (hover-only icons, rows that don't open with Enter, missing focus ring)
-- Missing error states on tables
-- The trash icon that removes a filter
-- A side panel covering the table
-- Cut-off search box hints
+Never flag anything under "Intentional behaviour" in `DESIGN.md`, or a gray that its "Colour and contrast" section allows. Also never flag:
+
 - Blank (empty) values
-- gray_700 (#727a86) on attribute labels and small secondary text
-- Empty or unavailable values in gray_600 (#969da9)
-- The bulk-action bar (Actions, Change Severity, Track/Untrack) until design says otherwise
 
 ## In the old file but not in DESIGN.md
 
