@@ -142,3 +142,7 @@ Quotes are verbatim, typed by me (human-classified turns only). Card numbers ref
 - 2026-12-20 design-decisions.md: removed the outlined icon-only button bullet from "not in DESIGN.md". DESIGN.md now has that rule (gray stroke #cbd0d7, Accounts-tab example), and T25 keeps the card 6123 citation.
 - 2026-12-20 descriptions of ui-audit-rollup, ui-audit-status and ui-screen-audit: rewritten as "Use when…" triggers instead of a summary of what they produce.
 - Open question (2026-12-20): frontglance `DESIGN.md` gives "No tickets created yet" as an example of an empty-state headline. That contradicts rule 13 and 9213 ("Every empty-state title must be Title Case"). Should DESIGN.md be updated?
+
+- 2026-12-27 Answered: the empty-state message is 14px ("14"); the shared component change is card 9739. DESIGN.md's headline example now reads "No Tickets Created Yet", so that question is closed too.
+- 2026-12-27 design-decisions.md: removed the rules that repeat DESIGN.md (side panels, 10px, 800px, cut-off text, widgets, never-flag items); anything breaking DESIGN.md is still a Bug (my "ok" on card 9843).
+- 2026-12-27 rule 27 "Always add the HTML version": confirmed ("yes great").
